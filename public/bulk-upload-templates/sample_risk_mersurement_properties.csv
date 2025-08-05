@@ -1,0 +1,13 @@
+measurement_class_slug,name,slug,description,value,display_value
+analysis-likelihood,Low,analysis-likelihood-low,Low,1,1
+analysis-likelihood,Medium,analysis-likelihood-medium,Medium,2,2
+analysis-likelihood,High,analysis-likelihood-high,High,3,3
+analysis-impact,Low,analysis-impact-low,Low,1,1
+analysis-impact,Medium,analysis-impact-medium,Medium,2,2
+analysis-impact,High,analysis-impact-high,High,3,3
+treatment-likelihood,Low,treatment-likelihood-low,Low,1,1
+treatment-likelihood,Medium,treatment-likelihood-medium,Medium,2,2
+treatment-likelihood,High,treatment-likelihood-high,High,3,3
+treatment-impact,Low,treatment-impact-low,Low,1,1
+treatment-impact,Medium,treatment-impact-medium,Medium,2,2
+treatment-impact,High,treatment-impact-high,High,3,3

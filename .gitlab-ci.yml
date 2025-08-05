@@ -1,0 +1,61 @@
+image: docker:latest
+
+variables:
+  FF_NETWORK_PER_BUILD: "true"
+  DOCKER_TLS_CERTDIR: ""
+  DOCKER_HOST: unix:///var/run/docker.sock
+  DOCKER_DRIVER: overlay2
+  DOCKER_BUILDKIT: "1"
+  DOCKER_CLI_EXPERIMENTAL: "enabled"
+
+stages:
+  - build
+  - deploy
+
+build:
+  stage: build
+  only:
+    - release/dev
+    - release/uat
+  tags:
+    - build
+    - docker
+    - shell
+  script:
+    - if [ "$CI_COMMIT_BRANCH" = "release/uat" ]; then
+      - cp "$ENV_UAT" .env
+      - export RISKTECH_DOCKER_USERNAME=$CI_REGISTRY_USER
+      - export RISKTECH_DOCKER_PASSWORD=$CI_REGISTRY_PASSWORD
+      - sh build-and-push.sh v0.1.0
+    - else
+      - cp "$ENV_DEV" .env
+      - export RISKTECH_DOCKER_USERNAME=$CI_REGISTRY_USER
+      - export RISKTECH_DOCKER_PASSWORD=$CI_REGISTRY_PASSWORD
+      - sh build-and-push.sh v0.0.1
+    - fi
+
+deploy:
+  stage: deploy
+  only:
+    - release/dev
+    - release/uat
+  tags:
+    - build
+    - docker
+    - shell
+  before_script:
+    - 'command -v ssh-agent >/dev/null || ( apt-get update -y && apt-get install openssh-client -y )'
+    - eval $(ssh-agent -s)
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+    - ssh-add ~/.ssh/id_rsa
+    - echo "$SSH_KNOWN_HOSTS" >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+  script:
+    - if [ "$CI_COMMIT_BRANCH" = "release/uat" ]; then
+      - ssh root@128.199.127.110 "cd /opt/grc-stagging && docker pull registry.dev.risktech.asia/grc/web:v0.1.0 && docker compose up -d"
+    - else
+      - ssh root@128.199.127.110 "cd /opt/grc && docker pull registry.dev.risktech.asia/grc/web:v0.0.1 && docker compose up -d"
+    - fi

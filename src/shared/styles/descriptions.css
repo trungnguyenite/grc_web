@@ -1,0 +1,9 @@
+/* Make all Descriptions labels bold */
+.ant-descriptions-item-label {
+  font-weight: 700 !important;
+}
+
+/* Ensure the label text is properly emphasized */
+.ant-descriptions-item-label > span {
+  font-weight: 700 !important;
+}

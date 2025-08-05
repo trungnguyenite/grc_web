@@ -1,0 +1,508 @@
+/* Clickable Elements Global Styles */
+/* Comprehensive styling for all interactive elements with enhanced font-weight and cursor behavior */
+
+/* ========================================
+   PRIMARY BUTTONS
+   ======================================== */
+
+/* Ant Design Button Components */
+.ant-btn,
+button[class*="ant-btn"] {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.ant-btn:hover,
+button[class*="ant-btn"]:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+.ant-btn:disabled,
+button[class*="ant-btn"]:disabled {
+  cursor: not-allowed !important;
+  font-weight: 500 !important;
+}
+
+/* Refine Action Buttons */
+.refine-show-button,
+.refine-edit-button,
+.refine-delete-button,
+.refine-create-button,
+.refine-save-button,
+.refine-cancel-button {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+.refine-show-button:hover,
+.refine-edit-button:hover,
+.refine-delete-button:hover,
+.refine-create-button:hover,
+.refine-save-button:hover,
+.refine-cancel-button:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* ========================================
+   NAVIGATION ELEMENTS
+   ======================================== */
+
+/* Menu Items */
+.ant-menu-item,
+.ant-menu-submenu-title {
+  font-weight: 500 !important;
+  cursor: pointer !important;
+}
+
+.ant-menu-item:hover,
+.ant-menu-submenu-title:hover,
+.ant-menu-item-selected {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* Breadcrumb Links */
+.ant-breadcrumb a {
+  font-weight: 500 !important;
+  cursor: pointer !important;
+}
+
+.ant-breadcrumb a:hover {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* Navigation Links */
+a,
+.ant-typography a {
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+}
+
+a:hover,
+.ant-typography a:hover {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* ========================================
+   TABLE INTERACTIONS
+   ======================================== */
+
+/* Table Headers (Sortable) */
+.ant-table-thead > tr > th.ant-table-column-sort {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-table-thead > tr > th:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* Table Rows (Selectable) */
+.ant-table-tbody > tr.ant-table-row-selected,
+.ant-table-tbody > tr:hover {
+  cursor: pointer !important;
+}
+
+/* Table Action Columns */
+.ant-table-tbody > tr > td .ant-space {
+  font-weight: 500 !important;
+}
+
+.ant-table-tbody > tr > td .ant-space:hover {
+  font-weight: 600 !important;
+}
+
+/* Pagination */
+.ant-pagination-item,
+.ant-pagination-prev,
+.ant-pagination-next {
+  font-weight: 500 !important;
+  cursor: pointer !important;
+}
+
+.ant-pagination-item:hover,
+.ant-pagination-prev:hover,
+.ant-pagination-next:hover,
+.ant-pagination-item-active {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* ========================================
+   FORM ELEMENTS
+   ======================================== */
+
+/* Select Dropdowns */
+.ant-select-selector {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-select-selector:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-select-item {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-select-item:hover,
+.ant-select-item-option-selected {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* Radio Buttons */
+.ant-radio-wrapper {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-radio-wrapper:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* Checkboxes */
+.ant-checkbox-wrapper {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-checkbox-wrapper:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* Upload Components */
+.ant-upload,
+.ant-upload-btn {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-upload:hover,
+.ant-upload-btn:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* ========================================
+   DROPDOWN MENUS
+   ======================================== */
+
+/* Dropdown Triggers */
+.ant-dropdown-trigger {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-dropdown-trigger:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* Dropdown Menu Items */
+.ant-dropdown-menu-item {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-dropdown-menu-item:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* ========================================
+   MODAL & DRAWER ELEMENTS
+   ======================================== */
+
+/* Modal Close Button */
+.ant-modal-close {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-modal-close:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* Drawer Close Button */
+.ant-drawer-close {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-drawer-close:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* ========================================
+   TABS AND STEPS
+   ======================================== */
+
+/* Tab Items */
+.ant-tabs-tab {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-tabs-tab:hover,
+.ant-tabs-tab-active {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* Steps Navigation */
+.ant-steps-item {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-steps-item:hover,
+.ant-steps-item-active {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* ========================================
+   SIDEBAR ELEMENTS
+   ======================================== */
+
+/* Sidebar Toggle */
+.ant-layout-sider-trigger {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-layout-sider-trigger:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* ========================================
+   NOTIFICATION ELEMENTS
+   ======================================== */
+
+/* Notification Bell */
+.ant-badge {
+  cursor: pointer !important;
+}
+
+.ant-badge:hover {
+  cursor: pointer !important;
+}
+
+/* Notification Items */
+.ant-list-item {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-list-item:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* ========================================
+   CUSTOM INTERACTIVE ELEMENTS
+   ======================================== */
+
+/* Custom Clickable Elements with onClick */
+[onClick],
+[data-clickable="true"],
+.clickable {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+  transition: font-weight 0.2s ease-in-out !important;
+}
+
+[onClick]:hover,
+[data-clickable="true"]:hover,
+.clickable:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* Icons that are clickable */
+.anticon[onClick],
+.ant-btn-icon,
+svg[onClick] {
+  cursor: pointer !important;
+}
+
+.anticon[onClick]:hover,
+.ant-btn-icon:hover,
+svg[onClick]:hover {
+  cursor: pointer !important;
+}
+
+/* ========================================
+   TOOLBAR ELEMENTS
+   ======================================== */
+
+/* Search Input with clear functionality */
+.ant-input-search .ant-input-search-button {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-input-search .ant-input-search-button:hover {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* Filter and Sort buttons */
+.ant-input-affix-wrapper .ant-input-suffix {
+  cursor: pointer !important;
+}
+
+.ant-input-affix-wrapper .ant-input-suffix:hover {
+  cursor: pointer !important;
+}
+
+/* ========================================
+   DATE PICKER ELEMENTS
+   ======================================== */
+
+/* Date Picker */
+.ant-picker {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-picker:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.ant-picker-cell {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+}
+
+.ant-picker-cell:hover,
+.ant-picker-cell-selected {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+/* ========================================
+   FLOW NAVIGATION
+   ======================================== */
+
+/* Previous/Next buttons in flows */
+.flow-navigation-button {
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+.flow-navigation-button:hover {
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+.flow-navigation-button:disabled {
+  cursor: not-allowed !important;
+  font-weight: 500 !important;
+}
+
+/* ========================================
+   RESPONSIVE CONSIDERATIONS
+   ======================================== */
+
+/* Touch devices - increase touch target size */
+@media (hover: none) and (pointer: coarse) {
+  .ant-btn,
+  .ant-menu-item,
+  .ant-table-thead > tr > th,
+  .ant-select-selector,
+  .clickable {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY ENHANCEMENTS
+   ======================================== */
+
+/* Focus states for keyboard navigation */
+.ant-btn:focus,
+.ant-menu-item:focus,
+.ant-select-selector:focus,
+[onClick]:focus,
+.clickable:focus {
+  font-weight: 600 !important;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .ant-btn,
+  .ant-menu-item,
+  .clickable {
+    font-weight: 700 !important;
+  }
+  
+  .ant-btn:hover,
+  .ant-menu-item:hover,
+  .clickable:hover {
+    font-weight: 800 !important;
+  }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+/* Utility class for making any element clickable */
+.make-clickable {
+  cursor: pointer !important;
+  font-weight: 500 !important;
+  transition: font-weight 0.2s ease-in-out !important;
+  user-select: none !important;
+}
+
+.make-clickable:hover {
+  cursor: pointer !important;
+  font-weight: 600 !important;
+}
+
+.make-clickable:active {
+  cursor: pointer !important;
+  font-weight: 700 !important;
+}
+
+/* For elements that should not be selectable when clicked */
+.no-select {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+
+/* Hide interactive elements in print */
+@media print {
+  .ant-btn,
+  .ant-dropdown-trigger,
+  .clickable,
+  .make-clickable,
+  [onClick] {
+    display: none !important;
+  }
+}

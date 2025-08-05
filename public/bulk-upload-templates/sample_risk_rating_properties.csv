@@ -1,0 +1,5 @@
+name,slug,value,color,display_value
+Critical,critical,4.0,#FF0000,Critical Risk
+High,high,3.0,#FF8000,High Risk
+Medium,medium,2.0,#FFFF00,Medium Risk
+Low,low,1.0,#00FF00,Low Risk

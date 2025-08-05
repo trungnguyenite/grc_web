@@ -1,0 +1,5 @@
+name,slug,description,display_order
+Likelihood, analysis-likelihood, Likelihood for analysis assessment,1
+Impact, analysis-impact, Impact for analysis assessment,2
+Likelihood, treatment-likelihood, Likelihood for treatment assessment,3
+Impact, treatment-impact, Impact for treatment assessment,4

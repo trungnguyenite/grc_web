@@ -1,0 +1,1176 @@
+{
+  "login": {
+    "title": "Đăng nhập vào RiskTech",
+    "username": "Tên đăng nhập",
+    "username_required": "Vui lòng nhập tên đăng nhập!",
+    "password": "Mật khẩu",
+    "password_required": "Vui lòng nhập mật khẩu!",
+    "submit": "Đăng nhập"
+  },
+  "sider": {
+    "dashboard": "Trang chủ",
+    "admin": "Quản trị",
+    "users": "Người dùng",
+    "configuration": "Cấu hình",
+    "business_units": "Đơn vị kinh doanh",
+    "teams_management": "Quản lý nhóm",
+    "audit_management": "Quản lý kiểm toán",
+    "audit_plans": "Kế hoạch kiểm toán",
+    "audit_work_programs": "Chương trình kiểm toán",
+    "audit_execution": "Thực hiện kiểm toán",
+    "audit_reporting": "Báo cáo kiểm toán",
+    "alerts": "Cảnh báo",
+    "audit_measurement_classes": "Hạng mục đo lường kiểm toán",
+    "audit_criticalities": "Mức độ quan trọng kiểm toán",
+    "audit_flow": "Quy trình kiểm toán",
+    "assets_management": "Quản lý tài sản",
+    "assets": "Tài sản",
+    "organization": "Tổ chức",
+    "organizers": "Tổ chức quản lý",
+    "third_parties": "Bên thứ ba",
+    "risk_management": "Quản lý rủi ro",
+    "risks": "Rủi ro",
+    "risk_flow": "Quy trình rủi ro",
+    "risk_measurement_classes": "Hạng mục đo lường rủi ro"
+  },
+  "risks": {
+    "columns": {
+      "id": "ID",
+      "title": "Tiêu đề",
+      "status": "Trạng thái",
+      "category": "Danh mục",
+      "likelihood": "Khả năng",
+      "impact": "Tác động",
+      "owner": "Người phụ trách"
+    },
+    "create": {
+      "title": "Tạo Rủi ro"
+    },
+    "fields": {
+      "title": "Tiêu đề",
+      "description": "Mô tả",
+      "description_threats": "Mô tả các mối đe dọa",
+      "description_vulnerabilities": "Mô tả các lỗ hổng",
+      "shared_information": "Thông tin chia sẻ",
+      "controlled": "Kiểm soát",
+      "residual_score": "Điểm rủi ro còn lại",
+      "risk_score": "Điểm rủi ro",
+      "risk_score_formula": "Công thức tính điểm rủi ro",
+      "residual_risk": "Rủi ro còn lại",
+      "residual_risk_formula": "Công thức rủi ro còn lại",
+      "review": "Ngày đánh giá",
+      "expired": "Hết hạn",
+      "exceptions_issues": "Vấn đề ngoại lệ",
+      "controls_issues": "Vấn đề kiểm soát",
+      "control_in_design": "Kiểm soát đang thiết kế",
+      "expired_reviews": "Đánh giá hết hạn",
+      "risk_above_appetite": "Rủi ro vượt ngưỡng chấp nhận",
+      "workflow_status": "Trạng thái quy trình",
+      "risk_type": "Loại rủi ro",
+      "deleted": "Đã xóa",
+      "threat_ids": "Các mối đe dọa",
+      "vulnerability_ids": "Các lỗ hổng",
+      "tag_ids": "Các nhãn",
+      "asset_ids": "Tài sản",
+      "business_unit_ids": "Đơn vị kinh doanh",
+      "process_ids": "Quy trình",
+      "workflow_owner": "Người phụ trách quy trình",
+      "third_party_ids": "Bên thứ ba",
+      "exceptions": "Các ngoại lệ",
+      "threats": "Các mối đe dọa",
+      "vulnerabilities": "Các lỗ hổng",
+      "tags": "Các nhãn",
+      "related_assets": "Tài sản",
+      "business_units": "Đơn vị kinh doanh",
+      "processes": "Quy trình",
+      "shared_information": "Thông tin chia sẻ",
+      "controlled": "Kiểm soát",
+      "risk_mitigation_strategy_id": "Chiến lược giảm thiểu rủi ro"
+    },
+    "options": {
+      "status": {
+        "active": "Đang hoạt động",
+        "inactive": "Không hoạt động",
+        "mitigated": "Đã giảm thiểu"
+      },
+      "category": {
+        "category1": "Danh mục 1",
+        "category2": "Danh mục 2",
+        "category3": "Danh mục 3",
+        "category4": "Danh mục 4"
+      },
+      "likelihood": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4"
+      },
+      "impact": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4"
+      },
+      "risk_type": {
+        "third_party": "Rủi ro bên thứ ba",
+        "asset": "Rủi ro tài sản",
+        "business": "Rủi ro kinh doanh"
+      }
+    },
+    "edit": {
+      "title": "Chỉnh sửa Rủi ro"
+    },
+    "detail": {
+      "title": "Chi tiết rủi ro"
+    },
+    "logs": {
+      "title": "Nhật Ký Hoạt Động Rủi Ro"
+    }
+  },
+  "dashboard": {
+    "expired_tasks": "Công việc quá hạn",
+    "today_tasks": "Công việc hôm nay",
+    "future_tasks": "Công việc tương lai",
+    "risk_matrix": {
+      "title": "Ma trận rủi ro theo tài sản",
+      "description": "Rủi ro được nhóm theo phân loại ngưỡng ở giai đoạn phân tích và xử lý."
+    },
+    "compliance_status": {
+      "title": "Trạng thái tuân thủ hiện tại",
+      "description": "Biểu đồ này thể hiện trạng thái tuân thủ hiện tại cho từng gói tuân thủ. Các yêu cầu tuân thủ được xử lý thông qua việc sử dụng các Kiểm soát, Chính sách, Dự án, Ngoại lệ, Rủi ro, v.v. và các yếu tố xử lý này có trạng thái riêng (Thiếu Kiểm toán, Kiểm toán Thất bại, Thiếu Đánh giá, v.v.). Biểu đồ này hiển thị số lượng mục tuân thủ bị ảnh hưởng bởi một tùy chọn xử lý có trạng thái không ổn. Thanh càng dài thì gói càng có nhiều vấn đề và do đó càng ít khả năng tuân thủ."
+    }
+  },
+  "business_units": {
+    "create": {
+      "title": "Tạo Đơn Vị Kinh Doanh Mới",
+      "name": "Tên",
+      "name_required": "Vui lòng nhập tên đơn vị kinh doanh",
+      "name_help": "Ví dụ: Marketing, Sales, v.v.",
+      "name_placeholder": "Vui lòng nhập tên đơn vị kinh doanh",
+      "description": "Mô tả",
+      "description_placeholder": "Vui lòng nhập mô tả"
+    },
+    "edit": {
+      "title": "Chỉnh Sửa Đơn Vị Kinh Doanh",
+      "contact_user": "Người Liên Hệ",
+      "contact_user_required": "Vui lòng chọn người liên hệ",
+      "contact_user_placeholder": "Chọn người liên hệ"
+    },
+    "table": {
+      "name": "Tên",
+      "description": "Mô tả",
+      "contact": "Người Liên Hệ"
+    },
+    "title": "Đơn vị kinh doanh",
+    "detail": {
+      "title": "Chi Tiết Đơn Vị Kinh Doanh",
+      "info": "Thông Tin Đơn Vị Kinh Doanh",
+      "name": "Tên",
+      "description": "Mô tả",
+      "contact_user": "Người Liên Hệ",
+      "processes": "Quy Trình Kinh Doanh",
+      "members": "Thành viên đơn vị kinh doanh"
+    },
+    "logs": {
+      "title": "Nhật Ký Hoạt Động Đơn Vị Kinh Doanh"
+    },
+    "processes": {
+      "create": "Tạo Quy Trình Mới",
+      "edit": "Chỉnh Sửa Quy Trình",
+      "name": "Tên Quy Trình",
+      "description": "Mô tả",
+      "rto": "RTO",
+      "rpo": "RPO",
+      "rpd": "RPD"
+    },
+    "members": {
+      "name": "Tên",
+      "email": "Email",
+      "invite": "Mời thành viên",
+      "add_member": "Thêm thành viên"
+    }
+  },
+  "teams_management": {
+    "create": {
+      "title": "Tạo Nhóm Mới",
+      "name": "Tên",
+      "name_required": "Vui lòng nhập tên nhóm",
+      "name_placeholder": "Vui lòng nhập tên nhóm",
+      "team_permissions": "Quyền nhóm",
+      "access_all_projects": "Truy cập tất cả các dự án",
+      "can_create_projects": "Có thể tạo dự án",
+      "can_change_teams": "Có thể thay đổi nhóm",
+      "can_change_organizer_settings": "Có thể thay đổi cài đặt tổ chức",
+      "can_change_project_settings": "Có thể thay đổi cài đặt dự án",
+      "can_access_all_audit_projects": "Truy cập tất cả các dự án kiểm toán",
+      "can_approve_audit_work": "Phê duyệt công việc kiểm toán",
+      "can_change_assets": "Thay đổi tài sản",
+      "can_change_audit_criticality_rating_properties": "Thay đổi thuộc tính xếp hạng quan trọng kiểm toán",
+      "can_change_audit_criticality_ratings": "Thay đổi xếp hạng quan trọng kiểm toán",
+      "can_change_audit_measurement_classes": "Thay đổi hạng mục đo lường kiểm toán",
+      "can_change_audit_measurement_properties": "Thay đổi thuộc tính đo lường kiểm toán",
+      "can_change_audit_work_programs": "Thay đổi chương trình kiểm toán",
+      "can_change_audits": "Thay đổi kiểm toán",
+      "can_change_audits_files": "Thay đổi tệp kiểm toán",
+      "can_change_contacts": "Thay đổi liên hệ",
+      "can_change_risk_measurement_classes": "Thay đổi hạng mục đo lường rủi ro",
+      "can_change_risk_measurement_properties": "Thay đổi thuộc tính đo lường rủi ro",
+      "can_change_risk_rating_properties": "Thay đổi thuộc tính xếp hạng rủi ro",
+      "can_change_risk_ratings": "Thay đổi xếp hạng rủi ro",
+      "can_change_risks": "Thay đổi rủi ro",
+      "can_change_third_parties": "Thay đổi bên thứ ba",
+      "can_create_assets": "Tạo tài sản",
+      "can_create_audits": "Tạo kiểm toán",
+      "can_create_contacts": "Tạo liên hệ",
+      "can_create_risks": "Tạo rủi ro",
+      "can_create_third_parties": "Tạo bên thứ ba",
+      "can_delete_assets": "Xóa tài sản",
+      "can_delete_contacts": "Xóa liên hệ",
+      "can_delete_risks": "Xóa rủi ro",
+      "can_delete_third_parties": "Xóa bên thứ ba",
+      "can_manage_audit_assignments": "Quản lý phân công kiểm toán",
+      "can_perform_audit_work": "Thực hiện công việc kiểm toán",
+      "can_reject_audit_work": "Từ chối công việc kiểm toán",
+      "can_respond_to_findings": "Phản hồi kết quả phát hiện",
+      "can_upload_audit_documents": "Tải lên tài liệu kiểm toán",
+      "can_view_audits": "Xem kiểm toán",
+      "can_view_assets": "Xem tài sản",
+      "can_view_assigned_audits_only": "Chỉ xem kiểm toán được phân công",
+      "can_view_business_units": "Xem đơn vị kinh doanh",
+      "can_view_contacts": "Xem liên hệ",
+      "can_view_risks": "Xem rủi ro",
+      "can_view_third_parties": "Xem bên thứ ba",
+      "can_change_business_units": "Thay đổi đơn vị kinh doanh"
+    },
+    "edit": {
+      "title": "Chỉnh sửa Nhóm"
+    },
+    "invite": {
+      "add_member": "Thêm Thành Viên"
+    },
+    "table": {
+      "name": "Tên"
+    },
+    "title": "Quản Lý Nhóm",
+    "view_all_users": "Xem Tất Cả Người Dùng",
+    "users_modal": {
+      "title": "Tất Cả Người Dùng"
+    },
+    "view": {
+      "title": "Xem Chi Tiết Nhóm",
+      "team_info": "Thông Tin Nhóm",
+      "permissions": "Quyền Hạn",
+      "basic_permissions": "Quyền Cơ Bản",
+      "audit_permissions": "Quyền Kiểm Toán",
+      "audit_configuration": "Cấu Hình Kiểm Toán",
+      "risk_permissions": "Quyền Rủi Ro",
+      "asset_permissions": "Quyền Tài Sản",
+      "third_party_permissions": "Quyền Bên Thứ Ba",
+      "contact_permissions": "Quyền Liên Hệ",
+      "business_unit_permissions": "Quyền Đơn Vị Kinh Doanh",
+      "team_members": "Thành Viên Nhóm",
+      "member_name": "Tên",
+      "member_email": "Email",
+      "member_2fa": "Yêu Cầu 2FA"
+    },
+    "logs": {
+      "title": "Nhật Ký Hoạt Động Nhóm"
+    },
+    "pending_invites": {
+      "title": "Lời mời đang chờ",
+      "email": "Email",
+      "status": "Trạng thái",
+      "created_at": "Ngày mời"
+    }
+  },
+  "toolbar": {
+    "search": "Tìm kiếm...",
+    "views": "Chế độ xem",
+    "filter": "Lọc",
+    "sort": "Sắp xếp",
+    "columns": "Cột",
+    "add_column": "Thêm cột",
+    "columns_config": "Cấu hình cột",
+    "drag_drop_help": "Kéo và thả để sắp xếp lại các cột"
+  },
+  "common": {
+    "create": "Tạo",
+    "actions": "Hành động",
+    "view": "Xem",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "submit": "Xác nhận",
+    "cancel": "Hủy",
+    "confirm_delete": "Bạn có chắc chắn muốn xóa mục này không?",
+    "not_found": "Không tìm thấy mục",
+    "back": "Quay lại",
+    "save": "Lưu",
+    "user": "Người dùng",
+    "team": "Nhóm",
+    "created_at": "Ngày tạo",
+    "updated_at": "Ngày cập nhật",
+    "view_logs": "Xem Nhật Ký",
+    "yes": "Có",
+    "no": "Không",
+    "access_denied": "Bạn không có quyền truy cập trang này",
+    "unsaved_changes": {
+      "title": "Thay đổi chưa lưu",
+      "message": "Bạn có thay đổi chưa lưu. Bạn có chắc chắn muốn loại bỏ chúng không?",
+      "discard": "Loại bỏ thay đổi",
+      "keep_editing": "Tiếp tục chỉnh sửa"
+    }
+  },
+  "header": {
+    "logout": "Đăng xuất",
+    "language": "Ngôn ngữ",
+    "language.en": "🇬🇧 Tiếng Anh",
+    "language.vi": "🇻🇳 Tiếng Việt",
+    "profile": "Hồ sơ của tôi"
+  },
+  "audits": {
+    "permissions": {
+      "business_units_warning": "Bạn không có quyền xem các đơn vị kinh doanh. Vui lòng liên hệ với quản trị viên.",
+      "team_members_warning": "Bạn không có quyền chỉ định thành viên nhóm. Vui lòng liên hệ với quản trị viên.",
+      "work_programs_warning": "Bạn không có quyền xem chương trình kiểm toán. Vui lòng liên hệ với quản trị viên."
+    },
+    "audit_plans": {
+      "title": "Kế hoạch kiểm toán",
+      "columns": {
+        "title": "Tiêu đề",
+        "audit_title": "Tiêu đề kiểm toán",
+        "business_unit": "Đơn vị kinh doanh",
+        "process": "Quy trình",
+        "processes": "Các quy trình",
+        "sourcing": "Nguồn lực",
+        "timeline": "Thời gian kiểm toán",
+        "status": "Trạng thái",
+        "auditor_id": "Mã kiểm toán viên",
+        "senior_auditor_id": "Mã kiểm toán viên cao cấp",
+        "review_period": "Giai đoạn đánh giá",
+        "audit_duration": "Thời hạn kiểm toán",
+        "type": "Loại"
+      },
+      "details": {
+        "title": "Chi Tiết Kiểm Toán",
+        "general_info": "Thông Tin Chung Của Kiểm Toán",
+        "coverage": "Phạm Vi Kiểm Toán",
+        "audit_team": "Nhóm Kiểm Toán",
+        "auditor": "Kiểm Toán Viên",
+        "senior_auditor": "Kiểm Toán Viên Cao Cấp",
+        "audit_coordinator": "Điều Phối Viên Kiểm Toán",
+        "auditee": "Đối Tượng Kiểm Toán",
+        "scope_document": "Phạm Vi Công Việc",
+        "initial_document_request": "Yêu Cầu Tài Liệu Ban Đầu",
+        "work_programs": "Chương Trình Kiểm Toán"
+      }
+    },
+    "create": {
+      "title": "Tạo Kiểm Toán Nội Bộ"
+    },
+    "fields": {
+      "title": "Tiêu đề",
+      "business_unit": "Đơn vị kinh doanh",
+      "process": "Quy trình",
+      "processes": "Các quy trình",
+      "scope_of_work": "Phạm vi công việc",
+      "initial_document_request": "Yêu cầu tài liệu ban đầu",
+      "sourcing": "Nguồn lực",
+      "auditor": "Kiểm toán viên",
+      "senior_auditor": "Kiểm toán viên cao cấp",
+      "audit_coordinator": "Điều phối viên kiểm toán",
+      "auditee": "Đối tượng kiểm toán",
+      "audit_coverage": "Phạm vi kiểm toán",
+      "audit_timeline": "Thời gian kiểm toán",
+      "review_period": "Giai Đoạn Đánh Giá",
+      "audit_duration": "Thời Hạn Kiểm Toán",
+      "status": "Trạng thái",
+      "upload_file_failed": "Tải tệp lên thất bại",
+      "delete_file_failed": "Xóa tệp thất bại",
+      "upload_file": "Tải tệp lên"
+    },
+    "sections": {
+      "audit_details": "Chi Tiết Kiểm Toán",
+      "team_members": "Thành Viên Nhóm",
+      "timeline": "Thời Gian Kiểm Toán"
+    },
+    "placeholders": {
+      "select_business_unit": "Chọn đơn vị kinh doanh",
+      "select_process": "Chọn quy trình",
+      "select_processes": "Chọn các quy trình",
+      "select_auditor": "Chọn kiểm toán viên",
+      "select_senior_auditor": "Chọn kiểm toán viên cao cấp",
+      "select_audit_coordinator": "Chọn điều phối viên kiểm toán",
+      "select_auditee": "Chọn đối tượng kiểm toán",
+      "from_date": "Từ ngày",
+      "to_date": "Đến ngày"
+    },
+    "options": {
+      "sourcing": {
+        "in_house": "Nội bộ",
+        "outsourced": "Thuê ngoài",
+        "co_sourced": "Đồng cung cấp"
+      },
+      "status": {
+        "pending": "Đang chờ",
+        "approved": "Đã phê duyệt",
+        "in_progress": "Đang thực hiện",
+        "completed": "Đã hoàn thành"
+      },
+      "type": {
+        "internal": "Kiểm toán nội bộ",
+        "follow_up": "Theo dõi",
+        "compliance": "Tuân thủ",
+        "other": "Khác"
+      }
+    },
+    "edit": {
+      "title": "Chỉnh sửa Kiểm toán"
+    },
+    "logs": {
+      "title": "Nhật Ký Hoạt Động Kiểm Toán"
+    },
+    "work_programs": {
+      "title": "Chương Trình Kiểm Toán",
+      "create": {
+        "title": "Tạo Chương Trình Kiểm Toán"
+      },
+      "edit": {
+        "title": "Chỉnh Sửa Chương Trình Kiểm Toán"
+      },
+      "detail": {
+        "title": "Chi Tiết Chương Trình Kiểm Toán",
+        "general_info": "Thông Tin Chung Của Chương Trình Kiểm Toán",
+        "test_of_control": "Kiểm Tra Kiểm Soát",
+        "measurements": "Đo Lường",
+        "criticalities": "Mức Độ Quan Trọng",
+        "tests": "Kết Quả Kiểm Tra"
+      },
+      "columns": {
+        "control_objective": "Mục Tiêu Kiểm Soát",
+        "control_description": "Mô Tả Kiểm Soát",
+        "risk_description": "Mô Tả Rủi Ro",
+        "status": "Trạng Thái",
+        "progress": "Tiến Độ",
+        "test_of_control": "Kiểm tra kiểm soát"
+      },
+      "status": {
+        "not_initiated": "Chưa Bắt Đầu",
+        "on_going": "Đang Thực Hiện",
+        "completed": "Đã Hoàn Thành"
+      },
+      "tests": {
+        "create": {
+          "title": "Tạo Kiểm Tra Mới",
+          "button": "Thêm Kiểm Tra",
+          "success": "Tạo kiểm tra thành công"
+        },
+        "edit": {
+          "title": "Chỉnh Sửa Kiểm Tra",
+          "success": "Cập nhật kiểm tra thành công"
+        },
+        "fields": {
+          "conclusion_note": "Ghi Chú Kết Luận",
+          "working_paper": "Giấy Làm Việc"
+        },
+        "columns": {
+          "type": "Loại",
+          "audit_procedure": "Quy Trình Kiểm Toán",
+          "procedure_description": "Mô Tả Quy Trình",
+          "activity_description": "Mô Tả Hoạt Động Kiểm Soát",
+          "conclusion": "Kết Luận",
+          "status": "Trạng Thái",
+          "working_paper": "Giấy Làm Việc"
+        },
+        "type": {
+          "test_of_design": "Kiểm Tra Thiết Kế (ToD)",
+          "test_of_effectiveness": "Kiểm Tra Hiệu Quả (ToE)"
+        },
+        "conclusion": {
+          "appropriate": "Phù Hợp",
+          "inappropriate": "Không Phù Hợp",
+          "effective": "Hiệu Quả",
+          "ineffective": "Không Hiệu Quả"
+        },
+        "status": {
+          "in_progress": "Đang Tiến Hành",
+          "completed": "Hoàn Thành",
+          "reviewed_accepted": "Đã Xem Xét - Chấp Nhận",
+          "reviewed_rejected": "Đã Xem Xét - Từ Chối"
+        }
+      },
+      "observations": {
+        "title": "Nhận Xét Kiểm Toán",
+        "create": {
+          "title": "Tạo Nhận Xét Kiểm Toán",
+          "button": "Thêm Nhận Xét"
+        },
+        "edit": {
+          "title": "Chỉnh Sửa Nhận Xét Kiểm Toán"
+        },
+        "columns": {
+          "title": "Tiêu Đề",
+          "status": "Trạng Thái",
+          "risk_rating": "Mức Độ Rủi Ro",
+          "condition": "Tình Trạng",
+          "cause": "Nguyên Nhân",
+          "impact": "Tác Động",
+          "pic": "Người Phụ Trách",
+          "timeline": "Thời Hạn",
+          "test": "Kiểm Tra Liên Quan"
+        },
+        "fields": {
+          "title": "Tiêu Đề Nhận Xét",
+          "test": "Kiểm Tra Liên Quan",
+          "criteria": "Tiêu Chí",
+          "condition": "Tình Trạng",
+          "cause": "Nguyên Nhân",
+          "impact": "Tác Động",
+          "recommendation": "Khuyến Nghị",
+          "risk_rating": "Mức Độ Rủi Ro",
+          "rating_justification": "Giải Trình Mức Độ",
+          "management_response": "Phản Hồi Ban Quản Lý",
+          "pic": "Người Phụ Trách",
+          "timeline": "Ngày Hoàn Thành Dự Kiến",
+          "description": "Mô Tả",
+          "status": "Trạng Thái"
+        },
+        "placeholders": {
+          "title": "Nhập tiêu đề nhận xét",
+          "test": "Chọn kiểm tra liên quan",
+          "criteria": "Nhập tiêu chí hoặc cơ sở pháp lý",
+          "condition": "Mô tả tình trạng thực tế được phát hiện",
+          "cause": "Mô tả nguyên nhân gốc rễ",
+          "impact": "Mô tả hậu quả",
+          "recommendation": "Nhập khuyến nghị của kiểm toán viên",
+          "risk_rating": "Chọn mức độ rủi ro",
+          "rating_justification": "Giải trình cho mức độ đã chọn",
+          "management_response": "Nhập kế hoạch hành động của ban quản lý",
+          "pic": "Nhập người phụ trách",
+          "timeline": "Chọn ngày hoàn thành dự kiến",
+          "description": "Nhập mô tả chi tiết",
+          "status": "Chọn trạng thái nhận xét"
+        },
+        "status": {
+          "open": "Mở",
+          "in_progress": "Đang Thực Hiện",
+          "closed": "Đã Đóng"
+        },
+        "risk_rating": {
+          "high": "Cao",
+          "medium": "Trung Bình",
+          "low": "Thấp"
+        },
+        "validation": {
+          "title_required": "Tiêu đề nhận xét là bắt buộc",
+          "status_required": "Trạng thái là bắt buộc"
+        }
+      },
+      "validation": {
+        "required": "{field} là bắt buộc"
+      },
+      "labels": {
+        "select_measurement_property": "Chọn thuộc tính {className}"
+      },
+      "logs": {
+        "title": "Nhật Ký Hoạt Động Chương Trình Kiểm Toán"
+      }
+    }
+  },
+  "notifications": {
+    "title": "Thông báo",
+    "mark_all_as_read": "Đánh dấu tất cả là đã đọc",
+    "reload": "Tải lại",
+    "empty": "Không có thông báo",
+    "unread": "Chưa đọc",
+    "read": "Đã đọc",
+    "relative_time": "{time} trước"
+  },
+  "validation": {
+    "required": "{field} là bắt buộc"
+  },
+  "audit_measurement_classes": {
+    "title": "Hạng mục đo lường kiểm toán",
+    "create": {
+      "title": "Tạo hạng mục đo lường kiểm toán"
+    },
+    "table": {
+      "name": "Tên",
+      "slug": "Slug",
+      "order": "Thứ tự",
+      "properties": "Thuộc tính",
+      "properties_count": "Số thuộc tính"
+    },
+    "detail": {
+      "title": "Chi tiết hạng mục đo lường kiểm toán",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày cập nhật",
+      "properties": "Thuộc tính",
+      "property_name": "Tên thuộc tính",
+      "property_slug": "Slug thuộc tính",
+      "property_value": "Giá trị thuộc tính",
+      "property_description": "Mô tả thuộc tính",
+      "create_property": "Tạo thuộc tính",
+      "edit_property": "Chỉnh sửa thuộc tính",
+      "create_success": "Tạo thuộc tính thành công!",
+      "edit_success": "Cập nhật thuộc tính thành công!",
+      "property_display_value": "Giá trị hiển thị"
+    },
+    "edit": {
+      "title": "Chỉnh sửa hạng mục đo lường kiểm toán"
+    }
+  },
+  "audit_criticalities": {
+    "title": "Mức độ quan trọng kiểm toán",
+    "create": {
+      "title": "Tạo mức độ quan trọng kiểm toán"
+    },
+    "edit": {
+      "title": "Chỉnh sửa mức độ quan trọng kiểm toán"
+    },
+    "table": {
+      "name": "Tên",
+      "slug": "Slug",
+      "formula": "Công thức",
+      "order": "Thứ tự",
+      "properties": "Thuộc tính",
+      "properties_count": "Số thuộc tính"
+    },
+    "detail": {
+      "title": "Chi tiết mức độ quan trọng kiểm toán",
+      "organizer": "Tổ chức",
+      "properties": "Thuộc tính",
+      "property_name": "Tên thuộc tính",
+      "property_slug": "Slug thuộc tính",
+      "property_value": "Giá trị thuộc tính",
+      "property_color": "Màu sắc",
+      "property_criticality_rating": "Mức độ quan trọng",
+      "create_property": "Tạo thuộc tính",
+      "edit_property": "Chỉnh sửa thuộc tính",
+      "create_success": "Tạo thuộc tính thành công!",
+      "edit_success": "Cập nhật thuộc tính thành công!"
+    }
+  },
+  "profile": {
+    "edit": {
+      "title": "Chỉnh sửa hồ sơ"
+    },
+    "fields": {
+      "fullname": "Họ và tên",
+      "email": "Email",
+      "fullname_placeholder": "Nhập họ và tên của bạn",
+      "email_placeholder": "Nhập email của bạn",
+      "is_active": "Kích hoạt",
+      "is_superuser": "Quản trị viên",
+      "date_joined": "Ngày tham gia",
+      "last_login": "Đăng nhập lần cuối",
+      "active_yes": "Có",
+      "active_no": "Không",
+      "superuser_yes": "Có",
+      "superuser_no": "Không"
+    },
+    "detail": {
+      "title": "Hồ sơ của tôi"
+    },
+    "actions": {
+      "edit": "Chỉnh sửa hồ sơ",
+      "reset_password": "Đặt lại mật khẩu"
+    },
+    "password_reset": {
+      "title": "Đặt lại mật khẩu",
+      "description": "Mã xác thực sẽ được gửi đến địa chỉ email của bạn. Sử dụng nó để đặt lại mật khẩu.",
+      "step1_title": "Yêu cầu mã đặt lại",
+      "step1_description": "Nhấp vào nút bên dưới để gửi mã xác thực đến email của bạn.",
+      "step2_title": "Nhập mã xác thực",
+      "step2_description": "Nhập mã xác thực được gửi đến email của bạn.",
+      "step3_title": "Đặt mật khẩu mới",
+      "step3_description": "Nhập mật khẩu mới của bạn.",
+      "request_code": "Gửi mã đặt lại",
+      "verify_code": "Xác thực mã",
+      "reset_password": "Đặt lại mật khẩu",
+      "resend_code": "Gửi lại mã",
+      "verification_code": "Mã xác thực",
+      "verification_code_placeholder": "Nhập mã 6 chữ số",
+      "verification_code_required": "Vui lòng nhập mã xác thực",
+      "new_password": "Mật khẩu mới",
+      "new_password_placeholder": "Nhập mật khẩu mới",
+      "new_password_required": "Vui lòng nhập mật khẩu mới",
+      "confirm_password": "Xác nhận mật khẩu",
+      "confirm_password_placeholder": "Xác nhận mật khẩu mới",
+      "confirm_password_required": "Vui lòng xác nhận mật khẩu mới",
+      "passwords_mismatch": "Mật khẩu không khớp",
+      "password_min_length": "Mật khẩu phải có ít nhất 8 ký tự",
+      "success_request": "Mã xác thực đã được gửi đến email của bạn!",
+      "success_verify": "Xác thực mã thành công!",
+      "success_reset": "Đặt lại mật khẩu thành công!",
+      "error_request": "Không thể gửi mã xác thực",
+      "error_verify": "Mã xác thực không hợp lệ",
+      "error_reset": "Không thể đặt lại mật khẩu",
+      "send_link_description": "Liên kết đặt lại mật khẩu sẽ được gửi đến địa chỉ email của bạn. Nhấp vào liên kết trong email để đặt lại mật khẩu.",
+      "send_reset_link": "Gửi liên kết đặt lại",
+      "email_sent_success": "Liên kết đặt lại mật khẩu đã được gửi đến",
+      "email_sent_instructions": "Kiểm tra email của bạn và nhấp vào liên kết để đặt lại mật khẩu. Liên kết sẽ hết hạn sau 24 giờ.",
+      "close": "Đóng"
+    }
+  },
+  "audit_flow": {
+    "steps": {
+      "audits": "Kiểm toán",
+      "work_programs": "Chương trình kiểm toán",
+      "tests": "Kiểm tra",
+      "observations": "Nhận xét"
+    },
+    "warnings": {
+      "select_audit": "Vui lòng chọn kiểm toán trước khi chuyển sang bước tiếp theo",
+      "select_work_program": "Vui lòng chọn chương trình kiểm toán trước khi chuyển sang bước tiếp theo"
+    },
+    "navigation": {
+      "previous_step": "Bước trước",
+      "next_step": "Bước tiếp theo",
+      "finish": "Hoàn thành"
+    }
+  },
+  "risk_flow": {
+    "title": "Tiến độ quy trình quản lý rủi ro",
+    "progress_text": "Bước {{current}} của {{total}} • {{percentage}}% Hoàn thành",
+    "selected_risk": "Rủi ro đã chọn:",
+    "risk_type": "Loại rủi ro:",
+    "no_description": "Không có mô tả",
+    "not_calculated": "Chưa tính toán",
+    "not_set": "Chưa thiết lập",
+    "assigned": "Đã gán",
+    "not_assigned": "Chưa gán",
+    "steps": {
+      "identification": "Nhận diện rủi ro",
+      "assessment": "Đánh giá rủi ro",
+      "treatment": "Xử lý rủi ro",
+      "monitoring": "Giám sát rủi ro",
+      "reporting": "Báo cáo rủi ro",
+      "identification_description": "Nhận diện và ghi lại các rủi ro tiềm ẩn",
+      "assessment_description": "Phân tích và đánh giá tác động và khả năng xảy ra của rủi ro",
+      "treatment_description": "Xác định chiến lược giảm thiểu và kiểm soát rủi ro",
+      "monitoring_description": "Giám sát và đánh giá trạng thái rủi ro",
+      "reporting_description": "Tạo báo cáo và thống kê rủi ro"
+    },
+    "warnings": {
+      "select_risk": "Vui lòng chọn rủi ro trước khi chuyển sang bước tiếp theo",
+      "complete_previous_steps": "Vui lòng hoàn thành các bước trước đó"
+    },
+    "navigation": {
+      "previous_step": "Bước trước",
+      "next_step": "Bước tiếp theo",
+      "finish": "Hoàn thành"
+    },
+    "assessment": {
+      "title": "Đánh giá rủi ro"
+    },
+    "treatment": {
+      "title": "Xử lý & Giảm thiểu rủi ro"
+    },
+    "monitoring": {
+      "title": "Giám sát & Đánh giá rủi ro"
+    },
+    "reporting": {
+      "title": "Báo cáo & Thống kê rủi ro",
+      "overall_metrics": "Chỉ số tổng quan rủi ro",
+      "risk_scores": "Điểm số rủi ro",
+      "risk_types_distribution": "Phân phối loại rủi ro",
+      "total_risks": "Tổng số rủi ro",
+      "active_risks": "Rủi ro hoạt động",
+      "expired_risks": "Rủi ro quá hạn",
+      "above_appetite": "Vượt ngưỡng chấp nhận",
+      "average_risk_score": "Điểm rủi ro trung bình",
+      "average_residual_score": "Điểm rủi ro còn lại trung bình",
+      "risk": "rủi ro",
+      "risks": "rủi ro",
+      "no_data": "Thống kê rủi ro sẽ được hiển thị ở đây khi có dữ liệu"
+    }
+  },
+  "assets": {
+    "create": {
+      "title": "Tạo tài sản",
+      "name": "Tên tài sản",
+      "description": "Mô tả",
+      "reviewer_contact": "Người kiểm tra",
+      "grc_contact": "Người phụ trách GRC",
+      "asset_type": "Loại tài sản"
+    },
+    "edit": {
+      "title": "Chỉnh sửa tài sản",
+      "name": "Tên tài sản",
+      "description": "Mô tả",
+      "reviewer_contact": "Người kiểm tra",
+      "grc_contact": "Người phụ trách GRC",
+      "asset_type": "Loại tài sản",
+      "next_review_date": "Ngày đánh giá tiếp theo"
+    },
+    "detail": {
+      "info": "Thông Tin Tài Sản"
+    },
+    "logs": {
+      "title": "Nhật Ký Hoạt Động Tài Sản"
+    }
+  },
+  "contacts": {
+    "create": {
+      "title": "Tạo liên hệ",
+      "team_ids": "ID nhóm",
+      "team_ids_placeholder": "Các ID nhóm, phân tách bằng dấu phẩy",
+      "user_ids": "ID người dùng",
+      "user_ids_placeholder": "Các ID người dùng, phân tách bằng dấu phẩy"
+    }
+  },
+  "asset_types": {
+    "create": {
+      "title": "Tạo loại tài sản",
+      "name": "Tên loại tài sản"
+    }
+  },
+  "organizers": {
+    "title": "Tổ chức quản lý",
+    "table": {
+      "name": "Tên",
+      "slug": "Slug",
+      "description": "Mô tả"
+    },
+    "create": {
+      "title": "Tạo Tổ chức quản lý",
+      "name": "Tên tổ chức",
+      "name_required": "Vui lòng nhập tên tổ chức",
+      "name_placeholder": "Nhập tên tổ chức",
+      "slug": "Slug",
+      "slug_required": "Vui lòng nhập slug tổ chức",
+      "slug_placeholder": "Tự động tạo từ tên (bạn có thể chỉnh sửa)",
+      "slug_help": "Tự động tạo từ trường tên, nhưng bạn có thể thay đổi nếu cần",
+      "description": "Mô tả",
+      "description_placeholder": "Nhập mô tả tổ chức (tùy chọn)"
+    },
+    "edit": {
+      "title": "Chỉnh sửa Tổ chức quản lý",
+      "name": "Tên tổ chức",
+      "name_required": "Vui lòng nhập tên tổ chức",
+      "name_placeholder": "Nhập tên tổ chức",
+      "slug": "Slug",
+      "slug_required": "Vui lòng nhập slug tổ chức",
+      "slug_placeholder": "Nhập slug tổ chức",
+      "slug_help": "Định danh thân thiện với URL cho tổ chức",
+      "description": "Mô tả",
+      "description_placeholder": "Nhập mô tả tổ chức (tùy chọn)"
+    }
+  },
+  "third_parties": {
+    "title": "Bên thứ ba",
+    "table": {
+      "name": "Tên bên thứ ba",
+      "description": "Mô tả",
+      "third_party_type": "Loại bên thứ ba"
+    },
+    "create": {
+      "title": "Tạo bên thứ ba",
+      "name": "Tên bên thứ ba",
+      "description": "Mô tả",
+      "third_party_type": "Loại bên thứ ba",
+      "reviewer_contact": "Người kiểm tra",
+      "third_party_contact": "Người liên hệ bên thứ ba",
+      "required_controls": "Kiểm soát bắt buộc cho nhà cung cấp",
+      "supplier_contract_link": "Liên kết hợp đồng nhà cung cấp"
+    },
+    "edit": {
+      "title": "Chỉnh sửa bên thứ ba",
+      "name": "Tên bên thứ ba",
+      "description": "Mô tả",
+      "third_party_type": "Loại bên thứ ba",
+      "reviewer_contact": "Người kiểm tra",
+      "third_party_contact": "Người liên hệ bên thứ ba",
+      "required_controls": "Kiểm soát bắt buộc cho nhà cung cấp",
+      "supplier_contract_link": "Liên kết hợp đồng nhà cung cấp"
+    }
+  },
+  "threats": {
+    "create": {
+      "title": "Tạo Mối Đe Dọa",
+      "name": "Tên Mối Đe Dọa",
+      "asset_types": "Loại Tài Sản"
+    }
+  },
+  "vulnerabilities": {
+    "create": {
+      "title": "Tạo Lỗ Hổng",
+      "name": "Tên Lỗ Hổng",
+      "asset_types": "Loại Tài Sản"
+    }
+  },
+  "tags": {
+    "create": {
+      "title": "Tạo Thẻ",
+      "name": "Tên Thẻ",
+      "for_model": "Đối tượng"
+    },
+    "for_model": {
+      "internalaudit": "Kiểm toán",
+      "audittesting": "Kiểm thử kiểm toán",
+      "asset": "Tài sản",
+      "team": "Nhóm",
+      "risk": "Rủi ro",
+      "issue": "Vấn đề",
+      "recommendation": "Khuyến nghị",
+      "process": "Quy trình",
+      "businessunit": "Đơn vị kinh doanh",
+      "threat": "Mối đe dọa",
+      "exception": "Ngoại lệ"
+    }
+  },
+  "risk_measurement_classes": {
+    "title": "Hạng mục đo lường rủi ro",
+    "create": { "title": "Tạo hạng mục đo lường rủi ro" },
+    "edit": { "title": "Chỉnh sửa hạng mục đo lường rủi ro" },
+    "table": {
+      "name": "Tên",
+      "slug": "Slug",
+      "order": "Thứ tự",
+      "properties": "Thuộc tính",
+      "properties_count": "Số thuộc tính"
+    },
+    "detail": {
+      "title": "Chi tiết hạng mục đo lường rủi ro",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày cập nhật",
+      "properties": "Thuộc tính",
+      "property_name": "Tên thuộc tính",
+      "property_slug": "Slug thuộc tính",
+      "property_value": "Giá trị thuộc tính",
+      "property_description": "Mô tả thuộc tính",
+      "create_property": "Tạo thuộc tính",
+      "edit_property": "Chỉnh sửa thuộc tính",
+      "create_success": "Tạo thuộc tính thành công!",
+      "edit_success": "Cập nhật thuộc tính thành công!",
+      "property_display_value": "Giá trị hiển thị"
+    }
+  },
+  "risk_ratings": {
+    "title": "Xếp hạng rủi ro",
+    "create": { "title": "Tạo xếp hạng rủi ro" },
+    "edit": { "title": "Chỉnh sửa xếp hạng rủi ro" },
+    "table": {
+      "name": "Tên",
+      "slug": "Slug",
+      "formula": "Công thức",
+      "order": "Thứ tự",
+      "properties": "Thuộc tính",
+      "organizer": "Tổ chức"
+    },
+    "detail": {
+      "title": "Chi tiết xếp hạng rủi ro",
+      "property_name": "Tên thuộc tính",
+      "property_slug": "Slug thuộc tính",
+      "property_value": "Giá trị thuộc tính",
+      "property_color": "Màu sắc",
+      "property_rating": "Xếp hạng",
+      "property_display_value": "Giá trị hiển thị",
+      "properties": "Thuộc tính",
+      "organizer": "Tổ chức"
+    }
+  },
+  "risk_rating_properties": {
+    "title": "Thuộc tính xếp hạng rủi ro",
+    "create": { "title": "Tạo thuộc tính xếp hạng rủi ro" },
+    "edit": { "title": "Chỉnh sửa thuộc tính xếp hạng rủi ro" },
+    "table": {
+      "name": "Tên",
+      "slug": "Slug",
+      "value": "Giá trị",
+      "color": "Màu sắc",
+      "rating": "Xếp hạng",
+      "display_value": "Giá trị hiển thị",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày cập nhật"
+    },
+    "detail": {
+      "title": "Chi tiết thuộc tính xếp hạng rủi ro",
+      "name": "Tên",
+      "slug": "Slug",
+      "value": "Giá trị",
+      "color": "Màu sắc",
+      "rating": "Xếp hạng",
+      "display_value": "Giá trị hiển thị",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày cập nhật"
+    }
+  },
+  "risk_mitigation_strategies": {
+    "title": "Chiến lược giảm thiểu rủi ro",
+    "create": { "title": "Tạo chiến lược giảm thiểu rủi ro" },
+    "edit": { "title": "Chỉnh sửa chiến lược giảm thiểu rủi ro" },
+    "table": {
+      "name": "Tên",
+      "organizer": "Tổ chức",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày cập nhật",
+      "created_by": "Người tạo",
+      "updated_by": "Người cập nhật"
+    },
+    "detail": {
+      "title": "Chi tiết chiến lược giảm thiểu rủi ro",
+      "name": "Tên",
+      "organizer": "Tổ chức",
+      "created_at": "Ngày tạo",
+      "updated_at": "Ngày cập nhật",
+      "created_by": "Người tạo",
+      "updated_by": "Người cập nhật"
+    },
+    "logs": {
+      "title": "Nhật Ký Hoạt Động Chiến Lược Giảm Thiểu Rủi Ro"
+    }
+  },
+  "log_entries": {
+    "title": "Nhật Ký Hoạt Động",
+    "modal": {
+      "title": "Nhật Ký Hoạt Động"
+    },
+    "table": {
+      "timestamp": "Thời Gian",
+      "user": "Người Dùng",
+      "action": "Hành Động",
+      "changes": "Thay Đổi"
+    }
+  },
+  "user_management": {
+    "title": "Quản lý người dùng",
+    "invite_user": "Tạo người dùng mới",
+    "create_user": "Tạo người dùng mới",
+    "invite": {
+      "title": "Mời người dùng mới",
+      "button": "Mời người dùng",
+      "success": "Gửi lời mời người dùng thành công!",
+      "email": "Email",
+      "email_placeholder": "Nhập email người dùng",
+      "email_required": "Vui lòng nhập email người dùng",
+      "fullname": "Họ và tên",
+      "fullname_placeholder": "Nhập họ và tên người dùng",
+      "fullname_required": "Vui lòng nhập họ và tên người dùng",
+      "password": "Mật khẩu",
+      "password_placeholder": "Nhập mật khẩu tạm thời",
+      "password_required": "Vui lòng nhập mật khẩu người dùng",
+      "password_min_length": "Mật khẩu phải có ít nhất 8 ký tự"
+    },
+    "table": {
+      "fullname": "Họ và tên",
+      "email": "Email",
+      "role": "Vai trò",
+      "is_active": "Kích hoạt",
+      "date_joined": "Ngày tham gia",
+      "last_login": "Đăng nhập lần cuối"
+    },
+    "roles": {
+      "superuser": "Quản trị viên",
+      "admin": "Quản lý",
+      "user": "Người dùng"
+    }
+  },
+  "bulk_upload": {
+    "title": "Tải lên hàng loạt",
+    "upload_button": "Tải lên tệp",
+    "download_template": "Tải xuống mẫu",
+    "upload_file": "Tải lên tệp",
+    "template_description": "Tải xuống mẫu CSV để đảm bảo dữ liệu của bạn được định dạng chính xác.",
+    "drag_text": "Nhấp hoặc kéo tệp vào khu vực này để tải lên",
+    "drag_hint": "Hỗ trợ tệp CSV lên đến 5MB",
+    "no_file_selected": "Vui lòng chọn tệp để tải lên",
+    "invalid_file": "Tệp được chọn không hợp lệ",
+    "invalid_format": "Định dạng tệp không hợp lệ",
+    "accepted_formats": "Định dạng được chấp nhận: .csv",
+    "file_too_large": "Tệp quá lớn",
+    "max_size": "Kích thước tệp tối đa: 5MB",
+    "success": "Tải lên tệp thành công",
+    "error": "Không thể tải lên tệp",
+    "info_title": "Thông tin quan trọng",
+    "info_1": "Đảm bảo tệp CSV của bạn tuân theo định dạng chính xác được hiển thị trong mẫu",
+    "info_2": "Hàng đầu tiên phải chứa tiêu đề cột",
+    "info_3": "Các hàng trống sẽ bị bỏ qua",
+    "info_4": "Các bản ghi hiện có có cùng định danh sẽ được cập nhật",
+    "risk_measurement_classes": {
+      "title": "Tải lên hàng loạt hạng mục đo lường rủi ro",
+      "description": "Tải lên nhiều hạng mục đo lường rủi ro bằng tệp CSV.",
+      "button": "Tải lên hàng loạt hạng mục"
+    },
+    "risk_measurement_properties": {
+      "title": "Tải lên hàng loạt thuộc tính đo lường rủi ro",
+      "description": "Tải lên nhiều thuộc tính đo lường rủi ro bằng tệp CSV.",
+      "button": "Tải lên hàng loạt thuộc tính"
+    },
+    "risk_ratings": {
+      "title": "Tải lên hàng loạt xếp hạng rủi ro",
+      "description": "Tải lên nhiều xếp hạng rủi ro bằng tệp CSV.",
+      "button": "Tải lên hàng loạt xếp hạng"
+    },
+    "risk_rating_properties": {
+      "title": "Tải lên hàng loạt thuộc tính xếp hạng rủi ro",
+      "description": "Tải lên nhiều thuộc tính xếp hạng rủi ro bằng tệp CSV.",
+      "button": "Tải lên hàng loạt thuộc tính"
+    }
+  },
+  "no_organizer_access": {
+    "title": "Yêu cầu quyền truy cập",
+    "message": "Bạn cần được gán vào một tổ chức để truy cập tính năng này.",
+    "description": "Tài khoản của bạn hiện tại không được liên kết với bất kỳ tổ chức nào. Vui lòng liên hệ với quản trị viên hệ thống để được thêm vào nhóm tổ chức.",
+    "contact_admin": "Liên hệ quản trị viên",
+    "go_back": "Quay lại",
+    "profile_redirect": "Về hồ sơ"
+  },
+  "no_role_access": {
+    "message": "Bạn cần vai trò {{role}} để truy cập tính năng này.",
+    "description": "Vui lòng liên hệ với quản trị viên hệ thống nếu bạn tin rằng bạn nên có quyền truy cập trang này."
+  },
+  "invitation": {
+    "accept": {
+      "title": "Lời mời tham gia nhóm",
+      "description": "Bạn đã được mời tham gia một nhóm. Vui lòng nhập mật khẩu để chấp nhận lời mời này.",
+      "password": "Mật khẩu",
+      "password_placeholder": "Nhập mật khẩu của bạn",
+      "password_required": "Vui lòng nhập mật khẩu của bạn",
+      "accept_button": "Chấp nhận lời mời",
+      "decline_button": "Từ chối",
+      "accepting": "Đang chấp nhận...",
+      "success_title": "Đã chấp nhận lời mời!",
+      "success_description": "Bạn đã tham gia nhóm thành công. Bây giờ bạn có thể đăng nhập để truy cập tài khoản của mình.",
+      "error_title": "Không thể chấp nhận lời mời",
+      "error_description": "Đã xảy ra lỗi khi chấp nhận lời mời của bạn. Vui lòng thử lại hoặc liên hệ với quản trị viên nhóm.",
+      "invalid_title": "Lời mời không hợp lệ",
+      "invalid_description": "Liên kết lời mời không hợp lệ hoặc đã hết hạn. Vui lòng liên hệ với quản trị viên nhóm để được cấp lời mời mới.",
+      "validating": "Đang xác thực lời mời...",
+      "go_to_teams": "Đến Nhóm",
+      "go_to_login": "Đến Đăng nhập",
+      "try_again": "Thử lại"
+    },
+    "register": {
+      "title": "Tham gia nhóm",
+      "description": "Tạo tài khoản của bạn để chấp nhận lời mời tham gia nhóm",
+      "fullname": "Họ và tên",
+      "fullname_placeholder": "Nhập họ và tên của bạn",
+      "fullname_required": "Vui lòng nhập họ và tên của bạn",
+      "email": "Email",
+      "email_placeholder": "Nhập email của bạn",
+      "email_required": "Vui lòng nhập email của bạn",
+      "email_invalid": "Vui lòng nhập email hợp lệ",
+      "password": "Mật khẩu",
+      "password_placeholder": "Nhập mật khẩu của bạn",
+      "password_required": "Vui lòng nhập mật khẩu của bạn",
+      "password_min_length": "Mật khẩu phải có ít nhất 8 ký tự",
+      "confirm_password": "Xác nhận mật khẩu",
+      "confirm_password_placeholder": "Xác nhận mật khẩu của bạn",
+      "confirm_password_required": "Vui lòng xác nhận mật khẩu của bạn",
+      "passwords_mismatch": "Mật khẩu không khớp",
+      "create_account_button": "Tạo tài khoản & Tham gia nhóm",
+      "decline_button": "Từ chối lời mời",
+      "registering": "Đang tạo tài khoản...",
+      "success_title": "Chào mừng!",
+      "success_description": "Tài khoản của bạn đã được tạo thành công và bạn đã tham gia nhóm. Đang chuyển hướng đến đăng nhập...",
+      "error_title": "Đăng ký thất bại",
+      "error_description": "Đã xảy ra lỗi khi tạo tài khoản và chấp nhận lời mời. Vui lòng thử lại hoặc liên hệ với quản trị viên nhóm.",
+      "invalid_title": "Lời mời không hợp lệ",
+      "invalid_description": "Liên kết lời mời không hợp lệ hoặc đã hết hạn. Vui lòng liên hệ với quản trị viên nhóm để được cấp lời mời mới.",
+      "validating": "Đang xác thực lời mời...",
+      "go_to_login": "Đến Đăng nhập",
+      "try_again": "Thử lại"
+    }
+  }
+}

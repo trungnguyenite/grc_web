@@ -1,0 +1,23 @@
+{
+  "brand": {
+    "primaryColor": "#FF8752",
+    "fontFamily": "Inter, Arial, sans-serif"
+  },
+  "background": {
+    "app": "#ffffff",
+    "text": "#1B1C1D"
+  },
+  "sider": {
+    "background": "#1B1C1D",
+    "itemBackground": "#282A2C",
+    "subMenuBackground": "#292929",
+    "popupBackground": "#282A2C",
+    "text": "#ffffff",
+    "itemActiveBackground": "#FF8752",
+    "itemActiveText": "#ffffff"
+  },
+  "table": {
+    "headerBackground": "#FF8752",
+    "headerText": "#ffffff"
+  }
+}
